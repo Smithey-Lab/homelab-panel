@@ -1,10 +1,10 @@
 # Direct dependencies, pinned. requirements.lock is the fully resolved set and
 # is what install.sh actually installs. Bump here, regenerate the lock, run
 # `pip-audit -r requirements.lock`, then run the tests.
-fastapi==0.167.0
-uvicorn[standard]==0.56.0
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
 httpx==0.29.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 psutil==7.2.2
 dnspython==2.9.2
 cryptography==51.0.1
